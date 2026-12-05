@@ -1,10 +1,10 @@
 {
-  "draw_no": "26/128",
-  "date": "2026-12-05",
-  "close_at": "2026-12-05T21:15:00+08:00",
+  "draw_no": "26/129",
+  "date": "2026-12-08",
+  "close_at": "2026-12-08T21:15:00+08:00",
   "est_first_prize": null,
   "jackpot": 0,
   "snowball_name": "",
   "turnover": 0,
-  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —). [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]"
+  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —)."
 }

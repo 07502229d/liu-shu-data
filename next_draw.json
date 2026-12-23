@@ -6,5 +6,5 @@
   "jackpot": 0,
   "snowball_name": "",
   "turnover": 0,
-  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —)."
+  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —). [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]"
 }

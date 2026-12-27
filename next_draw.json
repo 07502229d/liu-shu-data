@@ -1,10 +1,10 @@
 {
   "draw_no": "26/137",
-  "date": "2026-12-26",
-  "close_at": "2026-12-26T21:15:00+08:00",
-  "est_first_prize": null,
-  "jackpot": 0,
+  "date": "2026-12-27",
+  "close_at": "2026-12-27T21:15:00+08:00",
+  "est_first_prize": 8000000,
+  "jackpot": 1545665,
   "snowball_name": "",
   "turnover": 0,
-  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —). [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]"
+  "source": "Manually verified 2026-12-27 against HKJC marksix page (draw 26/137 Sun 27/12/2026, close 21:15, est first prize HK$8,000,000, jackpot HK$1,545,665). Nightly updater GraphQL returns results only, no Defined next draw, so Tue/Thu/Sat roll-forward named Sat 26/12 wrongly."
 }

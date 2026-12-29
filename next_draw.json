@@ -1,10 +1,10 @@
 {
-  "draw_no": "26/138",
-  "date": "2026-12-29",
-  "close_at": "2026-12-29T21:15:00+08:00",
-  "est_first_prize": null,
-  "jackpot": 0,
-  "snowball_name": "",
-  "turnover": 0,
-  "source": "Schedule roll-forward (Tue/Thu/Sat, close 21:15 HKT); HKJC GraphQL unreachable at fetch time, estimated prize not available (shown as —). [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]"
+  "close_at": "2027-01-02T21:15:00+08:00",
+  "date": "2027-01-02",
+  "draw_no": "27/001",
+  "est_first_prize": 128000000,
+  "jackpot": 95000000,
+  "snowball_name": "新年金多寶",
+  "source": "Manually verified against HKJC official announcement 2026-12-27 (racingnews.hkjc.com): New Year snowball draw Sat 2027-01-02, close 21:15 HKT, snowball HK$95,000,000, estimated first prize HK$128,000,000 for a HK$10 unit; the draws originally scheduled 2026-12-29 and 2026-12-31 will not be held. HKJC GraphQL unreachable at fetch time. [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]",
+  "turnover": 0
 }

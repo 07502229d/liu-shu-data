@@ -9,7 +9,7 @@
 Run from anywhere; paths are absolute. Import to GitHub is the caller's job.
 """
 import gzip, json, os, subprocess, sys, urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 WEB = "/home/hatch/workspace/liu-shu-web"
 HERE = "/home/hatch/workspace/liu-shu-data-repo"
@@ -118,10 +118,27 @@ def keep_existing_next(draws_data):
             cur = json.load(f)
         last = draws_data["draws"][-1]
         yy, seq = (int(x) for x in last["id"].split("/"))
-        if cur.get("draw_no") != f"{yy:02d}/{seq + 1:03d}":
+        # Immediate next draw, allowing a year rollover (e.g. 26/137 -> 27/001
+        # when the year-end draws are cancelled for a New Year snowball), or
+        # any entry explicitly marked manually verified against HKJC.
+        plausible = {f"{yy:02d}/{seq + 1:03d}", f"{(yy + 1) % 100:02d}/001"}
+        if cur.get("draw_no") not in plausible and \
+                "Manually verified" not in cur.get("source", ""):
+            return None
+        if date.fromisoformat(cur["date"]) <= date.fromisoformat(last["date"]):
             return None
         if date.fromisoformat(cur["date"]) < date.today():
             return None
+        # Once betting has closed the entry is stale: either the result is
+        # already in draws.json or the draw was cancelled (2026-12-29), so
+        # do not keep naming it as the next draw.
+        close_at = cur.get("close_at")
+        if close_at:
+            try:
+                if datetime.fromisoformat(close_at) <= datetime.now(timezone.utc):
+                    return None
+            except Exception:
+                pass
         if "Kept by nightly updater" not in cur.get("source", ""):
             cur["source"] = (cur.get("source", "") +
                 " [Kept by nightly updater: GraphQL unreachable; entry matches next draw and is still upcoming.]").strip()
